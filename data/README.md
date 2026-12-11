@@ -1,0 +1,1 @@
+# Dataset notes\n\n`btc_sample.csv` is a source-project artefact. Its initial rows contain zero-valued prices, so inspect and clean it before training. Unrelated datasets from the source repository were intentionally excluded. See the root README for data validation guidance.\n
