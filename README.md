@@ -112,3 +112,13 @@ A personal contribution section should be added only after confirming the specif
 ## Disclaimer
 
 This repository is an educational research prototype. It is not investment advice, and its backtest outputs should not be interpreted as forecasts or recommendations to trade Bitcoin.
+
+## Documentation pack
+
+- [Project explained](docs/PROJECT_EXPLAINED.md) — plain-language walkthrough of the problem, PPO, environment, actions, rewards, and app.
+- [Case study](docs/CASE_STUDY.md) — hypothetical user scenario explaining portfolio allocation and interpretation of results.
+- [Research and validation protocol](docs/RESEARCH_AND_VALIDATION.md) — chronological splits, benchmark design, leakage checks, metrics, and release criteria.
+- [Model card](docs/MODEL_CARD.md) — intended use, model provenance, limitations, and responsible-use guidance.
+- [Data dictionary](docs/DATA_DICTIONARY.md) — input schema, features, actions, and reward definition.
+
+These documents describe the existing prototype and recommended validation work. The case study is illustrative; it is not a report of actual model performance.
